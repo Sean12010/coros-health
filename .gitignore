@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+config.json
+token_web.json
+token_mobile.json
+.DS_Store
